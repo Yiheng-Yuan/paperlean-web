@@ -1,0 +1,1 @@
+import{a as n}from"./chunk-VFJ7SWZ7.js";import"./chunk-FSRPMVAS.js";var o=[],s=self;s.onmessage=({data:e})=>{if(Array.isArray(e)){o.push(e);return}s.onmessage=null;try{s.postMessage(n(o,e))}catch{s.postMessage(null)}};

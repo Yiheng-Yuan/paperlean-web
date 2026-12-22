@@ -1,0 +1,1 @@
+import{u as s}from"./chunk-SBVS6QCG.js";import"./chunk-HXQHBRXO.js";import"./chunk-FSRPMVAS.js";var e=self;e.onmessage=o=>{e.onmessage=null;try{e.postMessage({report:s(o.data)})}catch{e.postMessage({failed:!0})}};

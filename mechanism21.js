@@ -1,0 +1,1 @@
+import{b as t,c as o}from"./chunk-H4EEPNL3.js";import"./chunk-O75NACTB.js";import"./chunk-FSRPMVAS.js";self.onmessage=async({data:s})=>{let e;try{typeof s=="string"?e={ok:!0,value:await t(s)}:s.action==="stress"?e={ok:!0,stress:await o(s.raw)}:e={ok:!1,reason:""}}catch(r){e={ok:!1,reason:r instanceof Error?r.message.slice(0,250):""}}self.postMessage(e)};

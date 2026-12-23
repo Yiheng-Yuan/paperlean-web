@@ -1,0 +1,1 @@
+import{a,b,c,d,e,f,g,h,i}from"./chunk-Q7DEH6ZT.js";import"./chunk-5U7MIS7H.js";import"./chunk-CDJX2Y73.js";import"./chunk-3EDCRJT2.js";import"./chunk-FSRPMVAS.js";export{g as cropCanvas,d as dimensions,i as drawPage,a as imageSuffix,f as importWithImages,c as ocrAdded,b as ocrHint,e as officePictures,h as recognize};

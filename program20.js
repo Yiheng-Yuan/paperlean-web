@@ -1,0 +1,1 @@
+import{a}from"./chunk-VYUIRMFE.js";import"./chunk-O75NACTB.js";import"./chunk-FSRPMVAS.js";self.onmessage=async t=>{let e;try{e={ok:!0,value:await a(t.data)}}catch(s){e={ok:!1,reason:s instanceof Error?s.message.slice(0,320):""}}self.postMessage(e)};
